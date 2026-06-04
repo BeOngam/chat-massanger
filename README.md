@@ -136,8 +136,13 @@ Then open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ## 📸 Screenshots
 
-> _Coming soon — UI is clean, trust me._
+![Screenshot 1](https://raw.githubusercontent.com/BeOngam/chat-massanger/main/Screenshot%202026-05-02%20093219.png)
 
+![Screenshot 2](https://raw.githubusercontent.com/BeOngam/chat-massanger/main/Screenshot%202026-05-02%20093256.png)
+
+![Screenshot 3](https://raw.githubusercontent.com/BeOngam/chat-massanger/main/Screenshot%202026-05-02%20095549.png)
+
+![Screenshot 4](https://raw.githubusercontent.com/BeOngam/chat-massanger/main/Screenshot%202026-05-02%20095605.png)
 ---
 
 ## 🧠 What I Learned
